@@ -17,13 +17,13 @@ Here's the schedule for the course.
 
 | 1 | 12 Aban | 	 [Data Cleaning and Preprocessing](https://docs.google.com/presentation/d/1KhqCu_6MCq9XnrJJvppR40Dz6ED97L3KLdwaTrGYuXA/edit?usp=sharing) | 	[EDA/Cleaning in Action](https://colab.research.google.com/drive/1tgSjMu0var9LQUNG8VymHV47NI7WfDAH?usp=sharing) | [Recording](https://www.aparat.com/v/2JOWb?playlist=1569063)
 
-| 2 | 17 Aban | [Data Visualization]() | 	[Visualization Notebook + Web Scraping Notebook](https://colab.research.google.com/drive/1didsHn5Hn3QkeLNuneGsS1Tp3jpuT1nI?usp=sharing) | [Recording](https://www.aparat.com/v/n885neb?playlist=1569063)
+| 2 | 17 Aban | [Data Visualization](https://docs.google.com/presentation/d/15CXxZYb86RK-S_J8BUsDWhUFgZI2r1FP1MYzGL6CPOc/edit?usp=sharing) | 	[Visualization Notebook + Web Scraping Notebook](https://colab.research.google.com/drive/1didsHn5Hn3QkeLNuneGsS1Tp3jpuT1nI?usp=sharing) | [Recording](https://www.aparat.com/v/n885neb?playlist=1569063)
 
-| 2 | 19 Aban | [Feature Engineering and Dimensionality Reduction]() | [Feature Engineering Notebook](https://www.google.com/url?q=https://a4re.ir/lab4&sa=D&source=editors&ust=1762007557390497&usg=AOvVaw2fuJILfAewb6HTT1IHEgDZ) | [Recording](https://www.aparat.com/v/d0007e8?playlist=1569063) | [Recording](https://www.aparat.com/v/HV1tT?playlist=1569063)
+| 2 | 19 Aban | [Feature Engineering and Dimensionality Reduction](https://docs.google.com/presentation/d/1oBSATb33muXaGcialg3EoqDZxlee7v1TRyEfUpiO-7c/edit?usp=sharing) | [Feature Engineering Notebook](https://www.google.com/url?q=https://a4re.ir/lab4&sa=D&source=editors&ust=1762007557390497&usg=AOvVaw2fuJILfAewb6HTT1IHEgDZ) | [Recording](https://www.aparat.com/v/d0007e8?playlist=1569063) | [Recording](https://www.aparat.com/v/HV1tT?playlist=1569063)
 
-| 3 | 24 Aban | 	[Different Problem Types and Accuracy Measures]() | [Accuracy Measures and Scikit-learn](https://colab.research.google.com/drive/1PYDfB4pAs0Hv2RY55Jsq4bsw9_ByNjsd?usp=sharing) |
+| 3 | 24 Aban | 	[Different Problem Types and Accuracy Measures](https://docs.google.com/presentation/d/1yggkLFtMtTS7Humsfzd8gRsgyknsFByUO_Bj1sSSY2E/edit?usp=sharing) | [Accuracy Measures and Scikit-learn](https://colab.research.google.com/drive/1PYDfB4pAs0Hv2RY55Jsq4bsw9_ByNjsd?usp=sharing) |
 
-| 3 | 26 Aban | 	[Regression Methods]() | [Regression Methods Notebook](https://colab.research.google.com/drive/1HRfgAfs94rtK9WdEUpO9Os43yEt-x7zd?usp=sharing) | [Recording](https://www.aparat.com/v/f4345ps?playlist=1569063)
+| 3 | 26 Aban | 	[Regression Methods](https://docs.google.com/presentation/d/1IiGiCpdESI_ypdjlOLCpBNXJcDrxflWvzzhxKOAfJBM/edit?usp=sharing) | [Regression Methods Notebook](https://colab.research.google.com/drive/1HRfgAfs94rtK9WdEUpO9Os43yEt-x7zd?usp=sharing) | [Recording](https://www.aparat.com/v/f4345ps?playlist=1569063)
 
 | 4 | 1 Azar | 	[Classification Methods]() | 	[Classification Methods Notebook](https://colab.research.google.com/drive/1uQRWXCp8o9tSJaRR8C31K2ZPMsHtbfOD?usp=sharing) | [Recording](https://www.aparat.com/v/e1243g0?playlist=1569063)
 
