@@ -25,9 +25,9 @@ Here's the schedule for the course.
 
 | 3 | 26 Aban | 	[Regression Methods](https://docs.google.com/presentation/d/1IiGiCpdESI_ypdjlOLCpBNXJcDrxflWvzzhxKOAfJBM/edit?usp=sharing) | [Regression Methods Notebook](https://colab.research.google.com/drive/1HRfgAfs94rtK9WdEUpO9Os43yEt-x7zd?usp=sharing) | [Recording](https://www.aparat.com/v/f4345ps?playlist=1569063)
 
-| 4 | 1 Azar | 	[Classification Methods]() | 	[Classification Methods Notebook](https://colab.research.google.com/drive/1uQRWXCp8o9tSJaRR8C31K2ZPMsHtbfOD?usp=sharing) | [Recording](https://www.aparat.com/v/e1243g0?playlist=1569063)
+| 4 | 1 Azar | 	[Classification Methods](https://docs.google.com/presentation/d/19nf_kpI_CNkjZeqQfKDBtGpjCCN2SIDp4IP4-QN6Ew4/edit?usp=sharing) | 	[Classification Methods Notebook](https://colab.research.google.com/drive/1uQRWXCp8o9tSJaRR8C31K2ZPMsHtbfOD?usp=sharing) | [Recording](https://www.aparat.com/v/e1243g0?playlist=1569063)
 
-| 4 | 3 Azar | [Multiclass/Multilabel Classification and Boosting]() | [Multiclass Classification and Boosting Notebook](https://colab.research.google.com/drive/1hqOlp9ps9Umby2Q3FZKEa6glS-g2Hkw-?usp=sharing) | [Recording](https://www.aparat.com/v/yJt5u?playlist=1569063)
+| 4 | 3 Azar | [Multiclass/Multilabel Classification and Boosting](https://docs.google.com/presentation/d/1cjIXj30PvfOomazshX0Tg4sIooouPX4NJ_5sUWeiYxk/edit?usp=sharing) | [Multiclass Classification and Boosting Notebook](https://colab.research.google.com/drive/1hqOlp9ps9Umby2Q3FZKEa6glS-g2Hkw-?usp=sharing) | [Recording](https://www.aparat.com/v/yJt5u?playlist=1569063)
 
 | 5 | 8 Azar | First Project Presentation | - | 404 :) |
 
