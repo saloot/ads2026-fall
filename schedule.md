@@ -33,9 +33,9 @@ Here's the schedule for the course.
 
 | 5 | 10 Azar | [Neural Networks](https://docs.google.com/presentation/d/1DflnlYoPzryYL98Opml7N0uPPSW9N4GnD5ZJ7WgbIe0/edit?usp=sharing) | [Neural Networks Notebook](https://colab.research.google.com/drive/1EuCbMozXH19FbIKmFJtyiCqkpLv5-gh9?usp=sharing) | [Recording](https://www.aparat.com/v/yJt5u?playlist=1569063)
 
-| 6 | 15 Azar | 	[Deep Learning]() | [Deep Learning Notebook](https://colab.research.google.com/drive/1KQAhxy2oVEvKzyyB7JqbGCKD7x-yso9B?usp=sharing) | [Recording](https://www.aparat.com/v/o42c0a9?playlist=1569063)
+| 6 | 15 Azar | 	[Deep Learning](https://docs.google.com/presentation/d/1egfSFsIvIRDUaTR4pX7FwzT9DCBC0EPkyYHW2X_MdvA/edit?usp=sharing) | [Deep Learning Notebook](https://colab.research.google.com/drive/1KQAhxy2oVEvKzyyB7JqbGCKD7x-yso9B?usp=sharing) | [Recording](https://www.aparat.com/v/o42c0a9?playlist=1569063)
 
-| 6 | 17 Azar | 	[Deep Learning Application: Image Classification]() | [Convolutional Neural Networks Notebook](https://colab.research.google.com/drive/17j_1eA9_hPPsDvtLdCqXXcCDBOm-tLWb?usp=sharing) | [Recording](https://www.aparat.com/v/y790tt7?playlist=1569063)
+| 6 | 17 Azar | 	[Deep Learning Application: Image Classification](https://docs.google.com/presentation/d/18r4Tc6x0w-_brNRvA1-zUQY1PRDMkyrvW4WIF2unUMA/edit?usp=sharing) | [Convolutional Neural Networks Notebook](https://colab.research.google.com/drive/17j_1eA9_hPPsDvtLdCqXXcCDBOm-tLWb?usp=sharing) | [Recording](https://www.aparat.com/v/y790tt7?playlist=1569063)
 
 | 7 | 22 Azar | 	[Generative AI](https://docs.google.com/presentation/d/1y3NydKw4fbFDI4iVGs-aV0eR5UpuE-1MuZTxQ8JJ2IU/edit?usp=sharing) | [GenAI Notebook](https://a4re.ir/lab12) | - |
 
